@@ -1,0 +1,32 @@
+{
+  "project": "Zippto Night Owl",
+  "currency": "INR",
+  "analysis_period": "2026-08-03 to 2026-11-22",
+  "launch_date": "2026-09-28",
+  "night_hours": "00:00-03:59 IST",
+  "metrics": {
+    "cleaned_delivered_orders": 316981,
+    "net_gmv_by_city": {
+      "Bengaluru": 32123771.74,
+      "Mumbai": 29164027.49,
+      "Gurugram": 17017372.66,
+      "Hyderabad": 16815852.52
+    },
+    "night_order_share_pct": 16.89,
+    "night_aov": 475.08,
+    "day_aov": 575.3,
+    "night_on_time_pct": 80.31,
+    "day_on_time_pct": 66.58,
+    "night_cm_per_order": -24.36,
+    "day_cm_per_order": 94.88,
+    "worst_night_cm_city": "Hyderabad",
+    "night_repeat_rate_pct": 85.72,
+    "night_refund_rate_pct": 2.72,
+    "day_refund_rate_pct": 1.81,
+    "duplicate_rows_removed": 3702,
+    "raw_utc_stamped_rows": 102224,
+    "experiment_control_orders_per_user": 0.6501,
+    "experiment_free_delivery_orders_per_user": 0.7467,
+    "experiment_lift_pct": 14.85
+  }
+}
