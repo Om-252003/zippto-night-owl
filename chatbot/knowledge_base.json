@@ -28,5 +28,46 @@
     "experiment_control_orders_per_user": 0.6501,
     "experiment_free_delivery_orders_per_user": 0.7467,
     "experiment_lift_pct": 14.85
+  },
+  "financial_breakdown": {
+    "night_orders": 29343,
+    "night_variable_contribution_margin_inr": 1345906.95,
+    "night_fixed_operating_cost_inr": 2060800.0,
+    "night_total_contribution_margin_inr": -714893.05,
+    "night_contribution_margin_per_order_inr": -24.36,
+    "explanation": "Night operations generate positive variable contribution before fixed night-operation costs. However, the fixed night-operation costs exceed that contribution, resulting in an overall negative contribution margin."
+  },
+  "city_night_profitability": {
+    "Bengaluru": {
+      "night_orders": 10070,
+      "total_cm_inr": -47252.86,
+      "cm_per_order_inr": -4.69
+    },
+    "Gurugram": {
+      "night_orders": 5239,
+      "total_cm_inr": -280221.9,
+      "cm_per_order_inr": -53.49
+    },
+    "Hyderabad": {
+      "night_orders": 5061,
+      "total_cm_inr": -276700.42,
+      "cm_per_order_inr": -54.67
+    },
+    "Mumbai": {
+      "night_orders": 8973,
+      "total_cm_inr": -110717.87,
+      "cm_per_order_inr": -12.34
+    }
+  },
+  "experiment_details": {
+    "experiment_name": "Night Free Delivery Experiment",
+    "outcome_definition": "Number of delivered night orders per randomly assigned experiment user, including users with zero orders.",
+    "control_night_orders_per_user": 0.6501,
+    "free_delivery_night_orders_per_user": 0.7467,
+    "relative_night_order_lift_pct": 14.85,
+    "control_variable_cm_per_assigned_user_inr": 38.44,
+    "free_delivery_variable_cm_per_assigned_user_inr": 25.71,
+    "variable_cm_difference_per_user_inr": -12.73,
+    "interpretation": "Free delivery increased night orders per assigned user but reduced variable contribution margin per assigned user. Higher demand did not translate into better unit economics. These are randomized experiment comparisons; shared fixed night costs are excluded from the causal variable-margin comparison."
   }
 }

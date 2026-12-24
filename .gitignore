@@ -1,0 +1,21 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+*credentials*.json
+*service_account*.json
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+
+# Temporary files
+*.log
+.DS_Store

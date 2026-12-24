@@ -1,3 +1,4 @@
+from pathlib import Path
 
 import os
 import json
@@ -15,12 +16,18 @@ st.caption("Ask questions about night-delivery business performance")
 
 @st.cache_data
 def load_knowledge():
-    with open("knowledge_base.json", encoding="utf-8") as f:
+    with open(Path(__file__).resolve().parent / "knowledge_base.json", encoding="utf-8") as f:
         return json.load(f)
 
 kb = load_knowledge()
 
 api_key = os.getenv("GEMINI_API_KEY")
+
+if not api_key:
+    try:
+        api_key = st.secrets.get("GEMINI_API_KEY")
+    except (FileNotFoundError, KeyError):
+        api_key = None
 
 if not api_key:
     st.error("GEMINI_API_KEY is not configured.")
