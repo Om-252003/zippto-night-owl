@@ -1,0 +1,80 @@
+ZIPPTO NIGHT OWL
+BUSINESS QUESTIONS & ANALYSIS
+Midnight-4 AM IST | Review period: 28 Sep-22 Nov 2026
+
+12 BUSINESS QUESTIONS
+
+1. How many delivered orders remain after cleaning all 16 weeks?
+   316,981 delivered orders.
+
+2. What is net GMV by city since launch, ranked highest to lowest?
+   Bengaluru ₹3.21 crore; Mumbai ₹2.92 crore; Gurugram ₹1.70 crore; Hyderabad ₹1.68 crore.
+
+3. What share of delivered orders since launch were placed at night?
+   16.89% (29,343 of 173,726 delivered orders).
+
+4. What is the average order value for night versus day orders?
+   Night ₹475.08; day ₹575.30.
+
+5. What percentage of night and day orders were delivered on time?
+   Night 80.31%; day 66.58% (different promised delivery times apply).
+
+6. What is the contribution margin per order for night and day?
+   Night −₹24.36; day +₹94.88, including allocated overnight store costs.
+
+7. Which city has the lowest night contribution margin per order?
+   Hyderabad, at −₹54.67 per night order.
+
+8. What percentage of night customers placed at least two night orders?
+   85.72% (7,687 of 8,968 night customers).
+
+9. What is the refunded GMV percentage for night versus day?
+   Night 2.72%; day 1.81% of gross GMV.
+
+10. How many duplicate order rows were removed?
+   3,702 duplicate rows.
+
+11. How many raw order rows had UTC-stamped timestamps?
+   102,224 raw rows.
+
+12. How did free delivery affect night orders per assigned user?
+   Free delivery 0.7467 versus control 0.6501 orders/user: +14.85% lift.
+
+BONUS ANALYSES & DELIVERABLES
+
+Customer segmentation: 28,612 day-only, 7,740 night-and-day, and 1,228 night-only customers; night-and-day shoppers averaged 7.26 orders each.
+
+Four-week demand forecast: Approximately 3,570 night orders per week, or 14,280 across the next four weeks, using a recent four-week average.
+
+Forecast validation: The selected baseline achieved 2.23% MAPE on two held-out weeks; this is a limited validation sample.
+
+AI chatbot: A deployed Gemini-powered Streamlit chatbot answers questions using the project’s verified analysis knowledge base.
+
+Interactive dashboard: A deployed Streamlit dashboard presents profitability, city comparisons, operations, A/B results and demand forecasts.
+
+
+==========================================================
+ZIPPTO NIGHT OWL - CFO DECISION MEMO
+Midnight-4 AM delivery | Review period: 28 September-22 November 2026
+
+MY RECOMMENDATION
+Keep night delivery, but run it more selectively. Customers are ordering after midnight, yet the service currently loses money once overnight store costs are included. Before expanding, we should find out which locations can serve these orders at a lower cost.
+
+FIVE NUMBERS THAT EXPLAIN THE DECISION
+1. 29,343 night orders - About 17 of every 100 delivered orders after launch happened between midnight and 4 AM. There is real demand.
+2. ₹24.36 lost per night order - After all included costs, each night order lost ₹24.36 on average. Total night loss: about ₹7.15 lakh.
+3. ₹20.61 lakh overnight store costs - Night orders covered their direct variable costs and generated ₹13.46 lakh before these fixed costs, but not enough to pay for overnight operations.
+4. ₹94.88 earned per day order - Daytime orders had positive contribution per order. The overnight operating model needs attention.
+5. 14.85% more orders with free delivery - The offer brought extra night orders, but reduced variable contribution by ₹12.73 per assigned customer. More orders did not mean better economics.
+
+WHERE SHOULD WE START
+We should review Gurugram and Hyderabad first. Gurugram has the biggest total night loss (about ₹2.80 lakh), while Hyderabad loses the most on each night order (₹54.67). Both need a closer look at staffing, store coverage and demand by hour. Bengaluru is the best place to try a smaller pilot: its loss is only ₹4.69 per night order, so a modest cost reduction might make a difference. Mumbai sits between these cases and should be monitored before changing its coverage.
+
+WHAT TO DO OVER THE NEXT FOUR WEEKS
+1. Test leaner overnight coverage. Try fewer staffed locations or shorter coverage in selected loss-making areas. Check whether savings outweigh any missed orders or slower deliveries.
+2. Do not roll out free delivery to everyone. Test it only with carefully chosen customers or order conditions. The experiment showed that higher order volume alone is not enough to justify the discount.
+3. Review results every week. Compare night orders, total contribution, overnight store costs, refunds and delivery reliability. Expand a change only if it reduces losses without seriously harming service.
+
+FORECAST: HOW MUCH DEMAND SHOULD WE PLAN FOR?
+Based on the last four observed weeks, we expect roughly 3,570 night orders per week, around 14,280 over the next four weeks. Use this to plan staffing and store coverage, not as a promise of profit or growth. The forecast was checked against only two past weeks, so it is a rough planning estimate. Night and day on-time percentages also use different delivery promises (15 versus 10 minutes), so they should not be treated as a direct speed comparison.
+
